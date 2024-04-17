@@ -1,6 +1,5 @@
 # **INTRODUÇÃO**
-O sistema que desenvolvemos tem como principal finalidade ajudar os usuários a gerenciar suas finanças de maneira eficaz. Iremos oferecer uma plataforma onde os usuários podem registrar suas despesas diárias, categorizá-las, acompanhar seus gastos ao longo do tempo e analisar seus padrões de consumo.
+O aplicativo que desenvolvemos foi criado para auxiliar as pessoas a administrarem suas finanças de maneira eficiente e organizada. Ele possibilita que os usuários insiram dados simples, como nome e renda, e executem ações como incluir despesas e verificar saldos. Além disso, o aplicativo oferece recursos para checar o saldo atual e receber avisos quando as despesas estão próximas de um limite estabelecido previamente.
 
-A ideia para essa abordagem se deve a uma dificuldade que muitas pessoas sofrem no nosso país, muito pelo fato de não termos uma educação financeira muito boa durante nossa vida acadêmica. E por conta dessa dificuldade uma maioria grande da população acaba se perdendo em seus gastos, gastando muito além do que podem e entrando em grandes dívidas.
-
-Em resumo, o sistema fornecerá uma maneira conveniente e eficiente para os usuários acompanharem e gerenciarem suas finanças pessoais, facilitando assim o controle sobre seus gastos.
+# **MOTIVAÇÃO**
+Criamos este software porque as pessoas desejam administrar melhor seu dinheiro. À medida que a vida moderna fica mais complicada e muda rapidamente, é fácil bagunçar seus gastos e perder seu equilíbrio financeiro. Portanto, criar uma ferramenta que ajude as pessoas a administrar seu dinheiro de maneira mais fácil e rápida pode realmente ajudar no bem-estar e segurança. Este programa foi feito para ser fácil de usar, para que as pessoas possam administrar melhor seu dinheiro e atingir seus objetivos financeiros.
