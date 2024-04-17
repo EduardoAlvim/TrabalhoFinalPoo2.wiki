@@ -1,0 +1,1 @@
+O padrão Proxy é uma forma de gerenciar a entrada e saída de dados, para que sejam controlados. Em palavras mais simples, o Proxy pode ser usado para verificar se as informações fornecidas por um usuário estão corretas antes de inserir mais uma despesa. Por exemplo, se o usuário tentar adicionar uma nova despesa que não comporta o saldo dele, a ação é bloqueada.
