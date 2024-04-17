@@ -14,7 +14,7 @@ A utilização do princípio aberto/fechado e do padrão Strategy permitiu adici
 **Complexidade dos Padrões de Projeto:**
 Em alguns casos, a aplicação dos padrões de projeto pode aumentar a complexidade do código, especialmente para desenvolvedores menos experientes. Foi o nosso caso, por isso foi preciso dedicarmos tempo para compreender completamente cada padrão e garantir sua aplicação correta no contexto do software.
 
-**Gerenciamento de Dependências:**
-O princípio da inversão de dependências é um pouco desafiador de implementar, especialmente em sistemas maiores com muitas classes e módulos interconectados. Foi necessário prestar atenção especial ao gerenciamento das dependências entre os diferentes componentes do sistema para garantir que o código fosse fácil de testar, manter e estender.
+**Dificuldade em pensar nos Padrões:**
+Foi um pouco difícil encontrar os padrões mais apropriados para aplicação, assumindo que tínhamos que colocar 5 padrões diferentes. Talvez a aplicação é um tanto quanto simples e não precise de 5 padrões de projeto necessariamente.
 
 De maneira sucinta, enquanto trabalhávamos no desenvolvimento deste software, adquirimos várias experiências valiosas em relação às práticas adequadas dos projetos de software. Também aprendemos que seguir os princípios de projeto apropriados e escolher os padrões de projeto certos para cada situação são importantes. Apesar de todas as dificuldades que encontramos no processo de escrever e desenvolver este software, as experiências pelas quais passamos ajudaram muito a melhorar nosso conhecimento na área de desenvolvimento de software.
